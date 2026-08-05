@@ -16,6 +16,7 @@ Aplicação de controle de produtos (CRUD) para a atividade de manutenção da U
 
 2. **Rodar o backend**
    ```
+   cd projeto-1-estoque
    cd backend
    mvn spring-boot:run
    ```
@@ -23,6 +24,7 @@ Aplicação de controle de produtos (CRUD) para a atividade de manutenção da U
 
 3. **Rodar o frontend** (em outro terminal)
    ```
+   cd projeto-1-estoque
    cd frontend
    npm install
    npm run dev
