@@ -1,0 +1,7 @@
+com\senac\estoque\controller\ProdutoController.class
+com\senac\estoque\model\Produto.class
+com\senac\estoque\EstoqueApplication.class
+com\senac\estoque\config\CorsConfig$1.class
+com\senac\estoque\DataSeeder.class
+com\senac\estoque\config\CorsConfig.class
+com\senac\estoque\repository\ProdutoRepository.class
